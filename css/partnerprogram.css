@@ -1,0 +1,25 @@
+.thick{
+	border: 2px solid #161f28;
+}
+
+.borderinline{
+	border: 2px solid #161f281a ;
+	padding: 8px ;
+	padding-left: 35px;
+	padding-right: 20px;
+    border-radius: 5px;
+
+}
+
+.submitbtn{
+	padding: 10px;
+	padding-left: 50px;
+	padding-right: 50px;
+	border-radius: 10px;
+
+	box-shadow: 2 0 10px 2px red;
+}
+
+.form-control input{
+	background-color: blue;
+}

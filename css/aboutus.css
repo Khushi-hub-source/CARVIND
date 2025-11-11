@@ -1,0 +1,15 @@
+.color{
+	background-color:#e42d2df5;
+	color:white;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	text-align: center;
+	height: 300px;
+	max-width: 100%;
+	font-size: 20px;
+}
+
+.color h1{
+	font-size: 65px;
+}
